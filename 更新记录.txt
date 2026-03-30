@@ -1,0 +1,23 @@
+4.0.0.3:
+	
+4.0.0.4:
+    1.更新TyCam lib 至 4.2.10
+    2.增加V 系列相机IR 极线矫正使能开关，和深度图对齐，实现逻辑参考Demo 文件Program.cs: TestIREpipolarRectification
+    3.移除opencv 依赖
+    4.序列化类定义
+	
+4.0.1.0
+    1.更新投影逻辑，保证xPitch,yPitch 为1MM
+    2.更新vtt，增加相机属性配置（对齐开关/IR极线矫正开关/采图超时时间）,增加color/ir图像输出。xPitch,yPitch输出
+	
+	
+4.0.1.1
+    1.更新投影逻辑,增加投影距离输入参数orthoRefZ_mm, 默认值2000(mm),不同距离下 xPitch,yPitch不同，满足不同精度相机
+    
+    
+4.0.2.10
+    1.更新Program.cs DEMO 程序投影逻辑
+    2.dll增加导出的版本号
+    
+4.0.2.11
+    1.更新tycam sdk 版本至4.2.11
